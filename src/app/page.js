@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import NewsSection from '@/components/NewsSection';
 import ContactForm from '@/components/ContactForm';
 
+export const revalidate = 60;
+
 const services = [
   {
     title: 'Μισθοδοσία',
